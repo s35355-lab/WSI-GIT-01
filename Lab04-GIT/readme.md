@@ -1,2 +1,2 @@
-Zapisałem coś w pliku w celu jego update'u :)
+Zapisałem coś w pliku celem update'u pliku 
 
